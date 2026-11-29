@@ -54,10 +54,10 @@
   "oid": "ac86a6e7c7b2964f49ab5572588e68a4fed4493a"
  },
  "dojo": {
-  "additions": 7324,
-  "commits": 1,
-  "deletions": 0,
-  "oid": "e9beba6b398af03e7cf99456c1a48c52db6e5d85"
+  "additions": 7328,
+  "commits": 2,
+  "deletions": 4,
+  "oid": "e5ba7f0557dc101ddc735605beaf5f37337a4b29"
  },
  "explainkit": {
   "additions": 3474,
